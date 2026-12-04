@@ -29,6 +29,20 @@ Most AI pilots are judged on accuracy and latency. The budget review asks a diff
 
 The day-by-day build plan is in [ROADMAP.md](ROADMAP.md).
 
+## Development
+
+Needs [uv](https://docs.astral.sh/uv/) and Python 3.11 or later.
+
+```bash
+uv sync                  # create the environment
+uv run ruff check .      # lint
+uv run ruff format .     # format
+uv run mypy              # type-check (strict)
+uv run pytest            # tests
+```
+
+CI runs the same checks on Python 3.11, 3.12 and 3.13 for every pull request.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
