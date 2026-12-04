@@ -4,7 +4,7 @@ One step per working day. Each step lands as its own pull request, reviewed and 
 
 ## v0.1.0 — 4 to 10 Dec 2026
 
-- [ ] **1. Project skeleton (Fri 4 Dec)** — `pyproject.toml` (uv, Python 3.11+), `src/` layout, ruff + mypy + pytest config, GitHub Actions CI running lint, type-check and tests, one placeholder test.
+- [x] **1. Project skeleton (Fri 4 Dec)** — `pyproject.toml` (uv, Python 3.11+), `src/` layout, ruff + mypy + pytest config, GitHub Actions CI running lint, type-check and tests, one placeholder test.
 - [ ] **2. Synthetic data generator (Sat 5 Dec)** — seeded generator for call-level logs: case id, step, model, input/output tokens, tool calls, retries, human-review minutes, outcome (resolved / reopened / escalated). Pydantic models for the schema. Tests for determinism and schema.
 - [ ] **3. Metric engine (Mon 7 Dec)** — pricing config (YAML) for tokens, tools and reviewer time; function that computes cost per resolved case from the logs. Resolved = closed and not reopened, whoever closed it. Unit tests including edge cases (zero resolved, all reopened).
 - [ ] **4. Leak breakdown (Tue 8 Dec)** — attribute cost to the six leaks (retries, tool calls, oversized context, human review, rework, reopened cases) and show each leak's share per resolved case. Tests that the parts add up to the total.
