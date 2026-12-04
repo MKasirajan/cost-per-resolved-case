@@ -1,6 +1,6 @@
 # cost-per-resolved-case
 
-**Status: work in progress — first release (v0.1.0) planned for 12 Dec 2026.**
+**Status: work in progress — first release (v0.1.0) planned for 10 Dec 2026.**
 
 Token price is the number on the vendor's invoice. It is not the number that decides whether an AI-handled workflow pays for itself.
 
