@@ -28,3 +28,6 @@ reports/out/
 .DS_Store
 .idea/
 .vscode/
+
+# Generated example logs
+examples/*/logs/
