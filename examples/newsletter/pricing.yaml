@@ -1,0 +1,15 @@
+# Illustrative prices for the newsletter's worked example. Not quotes from any provider.
+# With 2,000 input and 400 output tokens per case:
+#   model-a: 2,000 x $5/M + 400 x $25/M = $0.02 a case
+#   model-b: 2,000 x $15/M + 400 x $75/M = $0.06 a case
+# A person picking up a case spends 10 minutes at $24 an hour = $4.
+currency: USD
+models:
+  model-a:
+    input_per_million_tokens: 5.00
+    output_per_million_tokens: 25.00
+  model-b:
+    input_per_million_tokens: 15.00
+    output_per_million_tokens: 75.00
+tool_call: 0.0
+reviewer_per_hour: 24.00
