@@ -1,6 +1,6 @@
 [project]
 name = "cost-per-resolved-case"
-version = "0.1.0.dev0"
+version = "0.1.0"
 description = "Work out what one resolved case really costs when AI is in the loop, and where the money leaks."
 readme = "README.md"
 license = "MIT"
